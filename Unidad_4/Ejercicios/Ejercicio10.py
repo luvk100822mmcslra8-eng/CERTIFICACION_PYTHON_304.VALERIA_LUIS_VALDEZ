@@ -1,0 +1,12 @@
+import unittest
+"""Convertir grados Celsius a Farenheit"""
+
+def celsius_a_farenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+class PruebaTemperatura(unittest.TestCase):
+    def test_cero_grados(self):
+        self.assertEqual(celsius_a_farenheit(0), 32)
+
+    def test_temperatura_decimal(self):
+        self.assertAlmostEqual(celsius_a_farenheit(37.2), 98.96)
